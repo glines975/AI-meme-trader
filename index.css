@@ -1,0 +1,19 @@
+/* Global styles for the Vite build.
+   Tailwind is loaded via CDN in index.html, so this file mainly hosts base resets
+   and a couple of small UX tweaks used across the app. */
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #e5e7eb; /* matches bg-gray-200 in index.html */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}
+
